@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Advanced Prepositions Master",
+  "description": "Продвинутые предлоги и предложные выражения испанского языка (B1-C1) с объяснениями на армянском языке, упражнениями, диалогами, текстами и голосовой практикой.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
